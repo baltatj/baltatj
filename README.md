@@ -1,7 +1,13 @@
 ## Hi there 👋
+I’m a 3D Web Frontend and Systems Engineer from Germany - with a passion for graphics, interactive applications, and art.
+
+I work across frontend systems, realtime rendering, creative tooling, and game development with experience in Unity, Unreal Engine, and collaborative game jams.
+
+Currently painting jaws and crowns on screen in the dental industry. 🦷
 
 <!--
-**baltatj/baltatj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently working on a racing game project in Unreal 🏎️
+
 
 Here are some ideas to get you started:
 
@@ -11,6 +17,5 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
